@@ -1,4 +1,4 @@
-# 🏠 Real Estate Management System
+# 🏠 AI powered real estate listing platform
 
 A full-featured real estate web application built with **PHP** and **MySQL**, where sellers can list properties, buyers can browse, favorite, and book appointments or make offers, and admins manage the whole platform from a dedicated dashboard. It also includes **Stripe** payments, **Gmail SMTP** email/OTP verification, and an **AI chatbot** (Python + Flask + Google Gemini) that answers natural-language questions about property listings.
 
@@ -45,7 +45,7 @@ A full-featured real estate web application built with **PHP** and **MySQL**, wh
 - [XAMPP](https://www.apachefriends.org/) (or any PHP 7.4+ / MySQL stack) with Apache + MySQL
 - [Composer](https://getcomposer.org/)
 - Python 3.9+ (only needed for the AI chatbot server)
-- A Stripe account, a Gmail account with an [App Password](https://myaccount.google.com/apppasswords), and a [Google Gemini API key](https://aistudio.google.com/app/apikey)
+
 
 ### 1. Clone the repository
 ```bash

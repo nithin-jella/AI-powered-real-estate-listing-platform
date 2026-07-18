@@ -99,6 +99,4 @@ python chatbot_server.py
 - If you're setting this up from a copy of this project that previously had real keys hardcoded in the source, **rotate/revoke those keys** (Stripe, Gemini, Gmail App Password) before going further — treat any key that was ever committed or shared as compromised.
 - `config.php` uses a local MySQL root user with no password, which is standard for local XAMPP development only. Use a dedicated, least-privileged DB user with a real password in any shared or production environment.
 
-## 📄 License
 
-This project is provided for educational purposes. Add a license of your choice (e.g., MIT) if you plan to open-source it.

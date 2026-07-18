@@ -2,6 +2,9 @@
 
 A full-featured real estate web application built with **PHP** and **MySQL**, where sellers can list properties, buyers can browse, favorite, and book appointments or make offers, and admins manage the whole platform from a dedicated dashboard. It also includes **Stripe** payments, **Gmail SMTP** email/OTP verification, and an **AI chatbot** (Python + Flask + Google Gemini) that answers natural-language questions about property listings.
 
+<img width="1672" height="941" alt="real" src="https://github.com/user-attachments/assets/9ba0f6d5-2e4e-440c-967d-c109a9ea7158" />
+
+
 ## ✨ Features
 
 - **Property listings** — create, edit, delete, and browse properties for sale or rent, with images, location, price, and amenities (pool, dog-friendly, nearest school, transit access, etc.)
